@@ -52,16 +52,14 @@ function StudentInfo() {
               <th>Last Name</th>
               <th>Email</th>
               <th>Mobile Number</th>
-              <th>Course</th>
-            </thead>
+                        </thead>
             <tbody>
               <td>1</td>
               <td>Virat</td>
               <td>Kohli</td>
               <td>viratkohli@gmail.com</td>
               <td>9098402230</td>
-              <td>Java</td>
-            </tbody>
+                         </tbody>
           </table>
         </div>
       </section>
